@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control de Stock</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+
+<!-- PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>Control de Stock</h1>
+
+<div id="alerta" class="alerta oculto"></div>
+
+<input type="text" id="buscador" placeholder="Buscar producto...">
+
+<div class="formulario">
+    <input type="text" id="nombre" placeholder="Producto">
+    <input type="text" id="categoria" placeholder="Categoría">
+    <input type="number" id="cantidad" placeholder="Cantidad">
+
+    <button id="agregarBtn">Agregar</button>
+</div>
+
+<div class="exportar">
+    <button onclick="exportarExcel()">Excel</button>
+    <button onclick="exportarWord()">Word</button>
+    <button onclick="exportarPDF()">PDF</button>
+</div>
+
+<div id="lista"></div>
+
+<script type="module" src="apps.js"></script>
+
+</body>
+</html>
